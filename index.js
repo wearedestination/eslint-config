@@ -44,6 +44,7 @@ export default tseslint.config(
     },
     rules: {
       "no-console": ["error", { allow: ["warn", "error", "info"] }],
+      "no-param-reassign": "error",
       "@typescript-eslint/no-unsafe-assignment": "off",
       "@typescript-eslint/no-unsafe-argument": "off",
       "@typescript-eslint/no-unsafe-call": "off",
@@ -54,6 +55,7 @@ export default tseslint.config(
           checksVoidReturn: false,
         },
       ],
+      "@typescript-eslint/switch-exhaustiveness-check": "error",
       "@typescript-eslint/no-unused-vars": [
         "error",
         {
@@ -61,6 +63,7 @@ export default tseslint.config(
           varsIgnorePattern: "^_",
         },
       ],
+      "import-x/no-cycle": ["error", { ignoreExternal: true }],
       "import-x/order": [
         "error",
         {
